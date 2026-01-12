@@ -1,1 +1,1 @@
-# Muhammadja'far Kurs ishi
+Teatr chiptalari sotish Tuzulmasi
